@@ -5,6 +5,8 @@ subscriptions, usage metering, deterministic integer-money billing, sandbox paym
 and resilient asynchronous processing. It is a modular monolith written in Go with
 PostgreSQL and Redis.
 
+![Screenshot](docs/screenshot.png)
+
 This repository is **not claimed production-ready**. In particular, operational
 hardening, external payment-provider certification, security review, disaster-recovery
 drills, and sustained benchmark evidence are still required.
@@ -71,3 +73,7 @@ an image build. Actual results for this workspace are tracked in `PROGRESS.md`.
   of truth; no billing data is held only in Redis.
 - Webhook signatures cover the exact body and timestamp; deliveries beyond five minutes
   are rejected.
+
+## Author
+
+**Ivan Dhany Jessicca Prihandana** · [GitHub @ivanjessiccaprihandana](https://github.com/ivanjessiccaprihandana)
