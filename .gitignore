@@ -8,3 +8,11 @@ coverage.out
 *.log
 load-tests/results/*.json
 !load-tests/results/.gitkeep
+.env.*
+!.env.example
+node_modules/
+vendor/
+
+# Database dumps (migrations are tracked)
+*.sql
+!migrations/*.sql
